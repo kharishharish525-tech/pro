@@ -25,7 +25,7 @@ jobs:
 
       - name: Run Snyk security scan
         uses: snyk/actions/node@master
-        env :
-          SNYK_TOKEN:${{secrets.SNYK_TOKEN }}
+        env:
+          SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
         with:
-          args: --serverity-threshold=high
+          args: --severity-threshold=high
