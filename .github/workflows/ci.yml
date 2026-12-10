@@ -23,6 +23,7 @@ jobs:
       - name: Run tests
         run: npm test
 
+      
       - name: Run Snyk security scan
         uses: snyk/actions/node@master
         env :
